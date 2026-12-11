@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/static:latest
+FROM registry.access.redhat.com/hi/static:latest@sha256:695d6cfa709e0ffd52d0917a984f5196bef0c08014b514b564b5620174668194
 ARG BINARY=target/x86_64-unknown-linux-musl/release/smtp-s3-dump
 ARG VERSION
 
