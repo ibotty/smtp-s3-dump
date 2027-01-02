@@ -150,7 +150,7 @@ jobs:
     - run: chmod +x target/x86_64-unknown-linux-musl/release/smtp-s3-dump
 
     - name: Log into registry
-      uses: redhat-actions/podman-login@4c93cb1ea36b10156ea541570dc69bc04dffe10e # v1.1.2
+      uses: redhat-actions/podman-login@7719287bc958425c28c9137c5c95a2c13dae854b # v2.0.1
       with:
         registry: ${{ env.REGISTRY }}
         username: ${{ secrets.QUAY_USERNAME }}
